@@ -42,6 +42,11 @@ IG_COUNTER = QA.get('igCounter', [940, 30, 1050, 100])   # pílula "1/9" do app
 LUM = 90                                   # luminância considerada conteúdo (fundo é ~6)
 TOL = 0.002                                # fração de pixels tolerada numa faixa
 
+FUNDO = QA.get('fundo')                    # fundo claro ("#RRGGBB"): conteúdo é o que se afasta dele
+if FUNDO:
+    FUNDO = sum(int(FUNDO[k:k + 2], 16) * p for k, p in ((1, 0.299), (3, 0.587), (5, 0.114)))
+SANGRA = QA.get('sangra', {})              # lados que podem sangrar, por slide: {"1": ["direita", "rodapé"]}
+
 report, fails = [], []
 
 
@@ -53,7 +58,7 @@ def ok(cond, msg):
 
 def bright(a, x0, y0, x1, y1):
     reg = a[max(0, y0):min(H, y1), max(0, x0):min(W, x1)]
-    return float((reg > LUM).mean()) if reg.size else 0.0
+    return float(((np.abs(reg - FUNDO) > 12) if FUNDO else (reg > LUM)).mean()) if reg.size else 0.0
 
 
 files = [os.path.join(OUT, f'{i:02d}.png') for i in range(1, N + 1)]
@@ -74,14 +79,15 @@ for i, f in enumerate(files, 1):
     sides = [('esquerda', bright(lum, 0, 0, MARGIN, H)), ('direita', bright(lum, W - MARGIN, 0, W, H)), ('topo', bright(lum, 0, 0, W, MARGIN))]
     if not BLEED_BOTTOM:
         sides.append(('rodapé', bright(lum, 0, H - MARGIN, W, H)))
-    bad = [f'{n} {v * 100:.2f}%' for n, v in sides if v > TOL]
+    bad = [f'{n} {v * 100:.2f}%' for n, v in sides if v > TOL and n not in SANGRA.get(str(i), [])]
     ok(not bad, f'{tag}: bordas livres ({MARGIN} px)' + (f' — conteúdo em: {", ".join(bad)}' if bad else ''))
     cnt = bright(lum, *IG_COUNTER)
     ok(cnt <= TOL, f'{tag}: canto do contador nativo do Instagram livre ({cnt * 100:.2f}%)')
     if i == 1:
         cw = round(H * 0.75)
         x0, x1 = (W - cw) // 2, (W + cw) // 2
-        out = max(bright(lum, 0, 0, x0, H), bright(lum, x1, 0, W, H))
+        y1 = H if 'esquerda' not in SANGRA.get('1', []) else QA.get('fotoCapaY', H)      # a foto da capa pode sangrar; o texto não
+        out = max(bright(lum, 0, 0, x0, y1), bright(lum, x1, 0, W, y1))
         ok(out <= TOL, f'capa: conteúdo dentro do recorte 3:4 da grade do perfil (x {x0}–{x1})')
 
 font, small = reelcfg.font(22), reelcfg.font(16)
