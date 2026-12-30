@@ -44,7 +44,7 @@ Ficam no repositório só como histórico. Não apagar e **não executar**:
 - `npm run episodio -- <id>`, quando o roteiro tem o campo `voz`
 - `series/explica/scripts/episodio.sh`
 
-Conectores de voz disponíveis na sessão (ElevenLabs, Higgsfield) também não devem ser usados para narração.
+Conectores de voz disponíveis na sessão (ElevenLabs, Higgsfield) também não devem ser usados para narração. O mesmo vale para skills que geram voz (ex.: `mockup-video-fazlo`): a etapa de narração delas não se aplica aqui.
 
 ## Vídeo (1080×1920)
 
@@ -70,7 +70,9 @@ Conectores de voz disponíveis na sessão (ElevenLabs, Higgsfield) também não 
 
 O motor é próprio (`core/engine.js`: Canvas 2D → Chromium headless → ffmpeg). **O repositório não usa Remotion.** Comandos e estrutura no `README.md`.
 
-Preparar um contêiner novo:
+Ambiente de nuvem para abrir as sessões: **`fazlo-digital-reels-whisper`**. Ele libera os endereços de onde vem o modelo do Whisper (`huggingface.co`, `cas-bridge.xethub.hf.co`, `us.aws.cdn.hf.co`) e tem o script que instala as dependências Python. Os ambientes "Default" e "FAZLO Reels" não liberam esses endereços: neles o download do modelo falha (403).
+
+Preparar um contêiner novo (se o script do ambiente não tiver rodado):
 
 ```bash
 python3 -m pip install -r requirements.txt faster-whisper "av<17"
@@ -88,6 +90,8 @@ from faster_whisper import WhisperModel
 m = WhisperModel('small', device='cpu', compute_type='int8')
 segmentos, info = m.transcribe('narracao.mp3', language='pt', word_timestamps=True)
 ```
+
+O Whisper erra palavras, sobretudo em trechos curtos ("chega aí" virou "chegaria"), e às vezes acrescenta um "E": transcrever a narração inteira, usar os tempos dele e conferir o texto com o roteiro enviado.
 
 `tools/legenda-palavras/`: o `legenda.js` (páginas e desenho) serve para qualquer narração. O `legenda.py` só lê o alinhamento salvo da ElevenLabs e limita o destaque a 2 palavras; para narração enviada, as palavras vêm da transcrição.
 
