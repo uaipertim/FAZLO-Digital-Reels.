@@ -7,6 +7,7 @@
   "fonts": ["800 100px 'FZD Display'", "900 100px 'FZD Display'", "500 100px 'FZD Text'", "600 100px 'FZD Text'"],
   "assets": {
     "lia-capa": "carrosseis/manifesto-booking/src/assets/lia-capa.jpg",
+    "clara": "carrosseis/manifesto-booking/src/assets/clara.jpg",
     "lia-aponta": "carrosseis/manifesto-booking/src/assets/lia-aponta.jpg",
     "m-00": "reels/como-funciona-o-raio-x/src/assets/site/m-00.jpg",
     "hero-1": "reels/case-vale-dos-canteiros/src/assets/site/hero-1.jpg",
@@ -17,5 +18,5 @@
     "detalhes": "reels/mandou-mensagem/src/assets/hospeda/05-detalhes.jpg",
     "logo": "brand/logo/kit/FAZLO-logo-preta-transparente.svg"
   },
-  "qa": { "margin": 40, "fundo": "#F7F7F4", "fotoCapaY": 0, "sangra": { "1": ["esquerda", "direita", "topo", "rodapé", "contador"], "2": ["esquerda", "direita", "rodapé"], "3": ["rodapé"], "5": ["rodapé"], "6": ["direita", "topo", "contador"] } }
+  "qa": { "margin": 40, "fundo": "#F7F7F4", "fotoCapaY": 0, "sangra": { "1": ["esquerda", "direita", "topo", "rodapé", "contador"], "2": ["direita", "rodapé"], "3": ["rodapé"], "5": ["rodapé"], "6": ["direita", "topo", "contador"] } }
 }
