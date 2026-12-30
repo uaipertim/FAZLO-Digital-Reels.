@@ -23,6 +23,7 @@ Cada Reel vive numa pasta independente (`reel-NN/` ou, a partir de "Instagram n�
 | — | **"Como eu reservo?"** 7º episódio da série "Pelos olhos do hóspede", com voz: ninguém explicou o caminho para reservar | 38,3 s | com voz · aguardando aprovação | [`como-eu-reservo/`](como-eu-reservo) |
 | — | **"Que horas é o check-in?"** 8º episódio da série "Pelos olhos do hóspede", com voz: ele chegou cedo e esperou na recepção | 36,6 s | com voz · aguardando aprovação | [`horario-check-in/`](horario-check-in) |
 | — | **"Cabe a família toda?"** 9º episódio da série "Pelos olhos do hóspede", com voz: sem saber quantos cabem, ele não arriscou | 36,9 s | com voz · aguardando aprovação | [`cabe-a-familia/`](cabe-a-familia) |
+| — | **"Esse perfil é pra você."** Apresentadora em 3 cenas (vídeos enviados prontos), com split de telas reais do site e do Hospeda na demonstração, legenda palavra por palavra e DIRETO no fechamento. Montagem própria (`scripts/montar.cjs`), fora do `npm run build` | 23,6 s | aguardando aprovação | [`esse-perfil-e-pra-voce/`](esse-perfil-e-pra-voce) |
 
 Episódios da série "Pelos olhos do hóspede": `npm run episodio -- <id>` (só o roteiro em JSON, ver [`../series/pelos-olhos-do-hospede/`](../series/pelos-olhos-do-hospede)).
 

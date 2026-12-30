@@ -1,0 +1,55 @@
+Esse perfil é pra você: revisão técnica
+OK     4 vídeos entregues
+
+fazlo-digital-esse-perfil-e-pra-voce-sem-legenda.mp4  (18.9 MB)
+OK     h264 1080x1920 60 qps yuv420p; áudio aac 48000 Hz
+OK     duração 23.58 s (alvo 20–27 s)
+OK     vídeo e áudio com a mesma duração
+OK     -14.0 LUFS (alvo −14)
+OK     pico real -1.8 dBTP (limite −1)
+OK     sem quadros pretos
+
+fazlo-digital-esse-perfil-e-pra-voce-sem-split-sem-legenda.mp4  (21.3 MB)
+OK     h264 1080x1920 60 qps yuv420p; áudio aac 48000 Hz
+OK     duração 23.58 s (alvo 20–27 s)
+OK     vídeo e áudio com a mesma duração
+OK     -14.0 LUFS (alvo −14)
+OK     pico real -1.8 dBTP (limite −1)
+OK     sem quadros pretos
+
+fazlo-digital-esse-perfil-e-pra-voce-sem-split.mp4  (21.6 MB)
+OK     h264 1080x1920 60 qps yuv420p; áudio aac 48000 Hz
+OK     duração 23.58 s (alvo 20–27 s)
+OK     vídeo e áudio com a mesma duração
+OK     -14.0 LUFS (alvo −14)
+OK     pico real -1.8 dBTP (limite −1)
+OK     sem quadros pretos
+
+fazlo-digital-esse-perfil-e-pra-voce.mp4  (19.0 MB)
+OK     h264 1080x1920 60 qps yuv420p; áudio aac 48000 Hz
+OK     duração 23.58 s (alvo 20–27 s)
+OK     vídeo e áudio com a mesma duração
+OK     -14.0 LUFS (alvo −14)
+OK     pico real -1.8 dBTP (limite −1)
+OK     sem quadros pretos
+
+Legenda
+OK      0.13– 4.29 s (4.16 s, mínimo 1,5)  Se a sua pousada só vende pelo Booking,
+OK      4.29– 6.08 s (1.79 s, mínimo 1,5)  esse perfil é pra você.
+OK      6.23– 7.89 s (1.66 s, mínimo 1,5)  A gente cria o site da pousada
+OK      7.89– 9.73 s (1.84 s, mínimo 1,5)  e organiza a operação:
+OK      9.73–14.12 s (4.39 s, mínimo 1,5)  reserva, hóspede e caixa, sem caderno.
+OK     14.28–16.11 s (1.83 s, mínimo 1,5)  Bonito é importante.
+OK     16.11–19.00 s (2.89 s, mínimo 1,5)  Funcionar é obrigatório.
+OK     19.00–20.97 s (1.97 s, mínimo 1,5)  Quer que eu analise a sua pousada?
+OK     20.97–23.58 s  Escreve DIRETO nos comentários (texto grande; a legenda sai)
+OK     faixa da legenda: x 144–936, y 1312–1442 (x 130–950, y 1300–1450, folga da sombra 10 px)
+
+Sincronia e texto (voz final)
+OK     palavra na tela × subida da voz, depois das pausas: Se -25 ms, esse +35 ms, A +5 ms, reserva, -5 ms, Bonito +30 ms, Funcionar -5 ms, Quer +25 ms, Escreve +25 ms (limite ±80)
+OK     legenda × nova transcrição: 47 palavras, todas iguais
+
+Capa
+OK     capa 1080x1920 e recorte 3:4 1080x1440; título em y 1055–1510
+
+RESULTADO: aprovado

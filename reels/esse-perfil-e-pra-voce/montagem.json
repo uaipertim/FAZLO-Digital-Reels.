@@ -1,0 +1,35 @@
+{
+  "id": "esse-perfil-e-pra-voce",
+  "fps_fonte": 24,
+  "fps": 60,
+  "_": "corte = [primeiro quadro, quadro final (fora)] do arquivo da cena, a 24 qps; palavras = [texto, início em s no arquivo da cena, medido no espectrograma]; * = destaque em limão",
+  "cenas": [
+    { "id": "gancho", "arquivo": "cena-1-gancho.mp4", "corte": [28, 174],
+      "frases": [
+        [["Se", 1.30], ["a", 1.38], ["sua", 1.46], ["pousada", 1.78], ["só", 2.42], ["vende", 2.88], ["pelo", 3.24], ["Booking,", 3.50]],
+        [["esse", 5.46], ["perfil", 5.74], ["é", 6.15], ["*pra", 6.37], ["*você.", 6.52]]
+      ] },
+    { "id": "demonstracao", "arquivo": "cena-2-demonstracao.mp4", "corte": [23, 216],
+      "split_ate": 7.75,
+      "frases": [
+        [["A", 1.11], ["gente", 1.20], ["cria", 1.36], ["o", 1.66], ["*site", 1.76], ["da", 2.10], ["pousada", 2.26]],
+        [["e", 2.77], ["*organiza", 2.90], ["a", 3.42], ["operação:", 3.48]],
+        [["reserva,", 4.61], ["hóspede", 5.69], ["e", 6.47], ["caixa,", 6.62]],
+        [["*sem", 8.03], ["*caderno.", 8.30]]
+      ],
+      "telas": [
+        { "de": 0.0, "tela": "site" },
+        { "de": 2.74, "tela": "painel" },
+        { "de": 4.55, "tela": "calendario" },
+        { "de": 5.62, "tela": "detalhes" },
+        { "de": 6.44, "tela": "caixa" }
+      ] },
+    { "id": "fechamento", "arquivo": "cena-3-fechamento.mp4", "corte": [13, 240],
+      "frases": [
+        [["Bonito", 0.70], ["é", 1.16], ["importante.", 1.25]],
+        [["Funcionar", 2.53], ["é", 3.30], ["*obrigatório.", 3.40]],
+        [["Quer", 5.42], ["que", 5.58], ["eu", 5.66], ["analise", 5.75], ["a", 6.13], ["sua", 6.24], ["pousada?", 6.48]]
+      ],
+      "direto": [["Escreve", 7.39], ["DIRETO", 7.80], ["nos", 8.27], ["comentários", 8.46]] }
+  ]
+}
