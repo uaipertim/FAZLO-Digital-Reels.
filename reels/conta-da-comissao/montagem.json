@@ -1,0 +1,28 @@
+{
+  "id": "conta-da-comissao",
+  "fps_fonte": 24,
+  "fps": 60,
+  "_": "corte = [primeiro quadro, quadro final (fora)] do arquivo da cena, a 24 qps; palavras = [texto, início em s no arquivo da cena, medido no espectrograma]; * = destaque em limão; conta = quando cada parte do gráfico entra",
+  "cenas": [
+    { "id": "gancho", "arquivo": "cena-1-gancho.mp4", "corte": [30, 196],
+      "frases": [
+        [["Você", 1.37], ["já", 1.57], ["somou", 1.70], ["quanto", 2.20], ["paga", 2.50], ["de", 2.76], ["*comissão", 2.88], ["por", 3.44], ["mês?", 3.57]],
+        [["Eu", 5.37], ["somei.", 5.49]],
+        [["*Senta.", 7.46]]
+      ] },
+    { "id": "conta", "arquivo": "cena-2-conta.mp4", "corte": [7, 234], "split": true,
+      "frases": [
+        [["Exemplo:", 0.42], ["diária", 1.42], ["de", 1.89], ["*350,", 2.05]],
+        [["*20", 3.60], ["*reservas", 3.94], ["no", 4.52], ["mês.", 4.61]],
+        [["15%", 5.55], ["disso", 6.43], ["passa", 7.00], ["de", 7.34], ["*mil", 7.46], ["*reais.", 7.61]],
+        [["Todo", 9.04], ["mês.", 9.24]]
+      ],
+      "conta": { "diaria": 2.05, "reservas": 3.60, "total": 4.61, "quinze": 5.55, "mes": 7.00, "ano": 8.15 } },
+    { "id": "fechamento", "arquivo": "cena-3-fechamento.mp4", "corte": [33, 221],
+      "frases": [
+        [["*Reserva", 1.52], ["*direta", 1.94], ["não", 2.44], ["paga", 2.74], ["comissão.", 3.02]],
+        [["Quer", 4.12], ["fazer", 4.24], ["essa", 4.52], ["conta", 4.80], ["da", 5.11], ["sua", 5.20], ["pousada?", 5.43]]
+      ],
+      "chamada": [["Escreve", 6.48], ["CONTA", 7.03], ["nos", 7.36], ["comentários", 7.54]] }
+  ]
+}

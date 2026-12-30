@@ -1,0 +1,39 @@
+Conta da comissão: revisão técnica
+OK     2 vídeos entregues
+
+fazlo-digital-conta-da-comissao-sem-legenda.mp4  (25.7 MB)
+OK     h264 1080x1920 60 qps yuv420p; áudio aac 48000 Hz
+OK     duração 24.22 s (alvo 20–27 s)
+OK     vídeo e áudio com a mesma duração
+OK     -14.0 LUFS (alvo −14)
+OK     pico real -1.7 dBTP (limite −1)
+OK     sem quadros pretos
+
+fazlo-digital-conta-da-comissao.mp4  (23.9 MB)
+OK     h264 1080x1920 60 qps yuv420p; áudio aac 48000 Hz
+OK     duração 24.22 s (alvo 20–27 s)
+OK     vídeo e áudio com a mesma duração
+OK     -14.0 LUFS (alvo −14)
+OK     pico real -1.7 dBTP (limite −1)
+OK     sem quadros pretos
+
+Legenda
+OK      0.12– 2.19 s (2.07 s, mínimo 1,5)  Você já somou quanto paga de comissão
+OK      2.19– 4.12 s (1.93 s, mínimo 1,5)  por mês?
+OK      4.12– 6.92 s (2.80 s, mínimo 1,5)  Eu somei. Senta.
+OK      7.04–10.23 s (3.18 s, mínimo 1,5)  Exemplo: diária de 350,
+OK     10.23–12.18 s (1.95 s, mínimo 1,5)  20 reservas no mês.
+OK     12.18–16.38 s (4.20 s, mínimo 1,5)  15% disso passa de mil reais. Todo mês.
+OK     16.52–19.12 s (2.60 s, mínimo 1,5)  Reserva direta não paga comissão.
+OK     19.12–21.48 s (2.36 s, mínimo 1,5)  Quer fazer essa conta da sua pousada?
+OK     21.48–24.21 s  Escreve CONTA nos comentários (texto grande; a legenda sai)
+OK     faixa da legenda: x 178–908, y 1310–1442 (x 130–950, y 1300–1450, folga da sombra 10 px)
+
+Sincronia e texto (voz final)
+OK     palavra na tela × subida da voz, depois das pausas: Você +30 ms, Eu +35 ms, Senta. +80 ms, Exemplo: +25 ms, 20 +25 ms, 15% +80 ms, Todo +40 ms, Reserva +30 ms, Quer +50 ms, Escreve +25 ms (limite ±80)
+OK     legenda × nova transcrição: 44 palavras, todas iguais
+
+Capa
+OK     capa 1080x1920 e recorte 3:4 1080x1440; título em y 1140–1470
+
+RESULTADO: aprovado
