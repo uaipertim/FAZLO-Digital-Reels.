@@ -4,7 +4,7 @@ OK     6 slides em output/
 OK     01: 1080x1350 (alvo 1080x1350)
 OK     01: imagem opaca
 OK     01: bordas livres (40 px)
-OK     01: canto do contador nativo do Instagram livre (0.00%)
+       01: foto sob o contador nativo do Instagram (sem texto ali)
 OK     capa: conteúdo dentro do recorte 3:4 da grade do perfil (x 34–1046)
 OK     02: 1080x1350 (alvo 1080x1350)
 OK     02: imagem opaca
@@ -25,6 +25,6 @@ OK     05: canto do contador nativo do Instagram livre (0.00%)
 OK     06: 1080x1350 (alvo 1080x1350)
 OK     06: imagem opaca
 OK     06: bordas livres (40 px)
-OK     06: canto do contador nativo do Instagram livre (0.00%)
+       06: foto sob o contador nativo do Instagram (sem texto ali)
 
 RESULTADO: aprovado

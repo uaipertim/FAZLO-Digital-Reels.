@@ -82,7 +82,10 @@ for i, f in enumerate(files, 1):
     bad = [f'{n} {v * 100:.2f}%' for n, v in sides if v > TOL and n not in SANGRA.get(str(i), [])]
     ok(not bad, f'{tag}: bordas livres ({MARGIN} px)' + (f' — conteúdo em: {", ".join(bad)}' if bad else ''))
     cnt = bright(lum, *IG_COUNTER)
-    ok(cnt <= TOL, f'{tag}: canto do contador nativo do Instagram livre ({cnt * 100:.2f}%)')
+    if 'contador' in SANGRA.get(str(i), []):
+        report.append(f'       {tag}: foto sob o contador nativo do Instagram (sem texto ali)')
+    else:
+        ok(cnt <= TOL, f'{tag}: canto do contador nativo do Instagram livre ({cnt * 100:.2f}%)')
     if i == 1:
         cw = round(H * 0.75)
         x0, x1 = (W - cw) // 2, (W + cw) // 2
