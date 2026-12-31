@@ -101,6 +101,7 @@ carrosseis/
 destaques/                     # capas dos destaques do perfil (ver destaques/README.md)
 stories/
   fundos/                      # fundos para enquete e caixinha (ver stories/fundos/README.md)
+  retomada/                    # 3 stories de retomada do perfil (ver stories/retomada/README.md)
 ```
 
 Cada Reel:

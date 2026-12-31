@@ -1,0 +1,13 @@
+Stories de retomada: revisão
+
+OK     01: 1080x1920, opaco
+OK     01: texto igual ao do pacote
+OK     01: texto em x 84–999, y 1048–1534 (livre do app: x 64–1016, y 250–1600)
+OK     02: 1080x1920, opaco
+OK     02: texto igual ao do pacote + rótulo "FAZLO Hospeda · modelo, valores de exemplo"
+OK     02: texto em x 84–985, y 260–584 (livre do app: x 64–1016, y 250–1600)
+OK     03: 1080x1920, opaco
+OK     03: texto igual ao do pacote
+OK     03: texto em x 84–984, y 257–1598 (livre do app: x 64–1016, y 250–1600)
+
+RESULTADO: aprovado
