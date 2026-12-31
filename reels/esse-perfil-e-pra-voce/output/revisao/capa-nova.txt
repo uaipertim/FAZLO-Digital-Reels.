@@ -1,0 +1,8 @@
+Capa nova do Reel "Esse perfil é pra você": revisão
+
+OK     capa 1080x1920 e recorte 3:4 1080x1440 (y 240–1680)
+OK     texto: "Bonito é importante. Funcionar é obrigatório." (sem a pergunta do Booking)
+OK     texto dentro do recorte 3:4, com folga: y 310–798
+OK     texto fora da coluna de botões: x 84–879
+
+RESULTADO: aprovado

@@ -11,6 +11,8 @@
 | Sem split, com legenda | `output/fazlo-digital-esse-perfil-e-pra-voce-sem-split.mp4` |
 | Sem split, sem legenda | `output/fazlo-digital-esse-perfil-e-pra-voce-sem-split-sem-legenda.mp4` |
 | Capa e recorte 3:4 | `output/capa.png`, `output/capa-3x4.png` |
+| **Capa nova** (aguardando aprovação) e recorte 3:4 | `output/capa-nova.png`, `output/capa-nova-3x4.png` |
+| Capa nova ao lado do carrossel, e revisão | `output/revisao/capa-nova-grid.jpg`, `output/revisao/capa-nova.txt` |
 | Revisão | `output/revisao/qa.txt`, `output/revisao/quadros.jpg` |
 
 ## Fala (transcrita dos vídeos; o roteiro não veio junto)
@@ -27,11 +29,16 @@
 - **Sem legenda:** ficam só DIRETO, a logo e os rótulos das telas.
 - **Os vídeos têm credencial C2PA do Google** (mídia gerada por IA); o render não a preserva.
 
+## Capa nova
+
+No grid, o Reel ficou ao lado do carrossel "Sua pousada só vende pelo Booking?" com imagem e texto parecidos. A capa nova usa o texto "Bonito é importante. Funcionar é obrigatório." em faixa clara, em cima, e a Lia sorrindo embaixo (quadro da cena 2, 7,3 s): o contrário da capa do carrossel. A 1ª capa fica no repositório.
+
 ## Refazer
 
 ```bash
 node reels/esse-perfil-e-pra-voce/scripts/montar.cjs                       # 4 vídeos + capa
 HF_HUB_DISABLE_XET=1 python3 reels/esse-perfil-e-pra-voce/scripts/qa.py    # revisão
+node reels/esse-perfil-e-pra-voce/scripts/capa-nova.cjs                    # capa nova + grid
 ```
 
 Tempos, cortes e destaques: `montagem.json`. Não usa `npm run build` (há imagem de câmera).
